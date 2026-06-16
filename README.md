@@ -1,4 +1,4 @@
-# Ironman-face
+# Iron Man-face
 Small project  how to draw a carton face by trutle module.
 In this project i use just a turtle module and the drawing done by some coordinates and methods
 
