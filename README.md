@@ -7,7 +7,8 @@ In this project i use :
 ## Classes
 -Turtle
 -Window
-
+## Function
+-done
 ### Methods
 -speed
 -setup
